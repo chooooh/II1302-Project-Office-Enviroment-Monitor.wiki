@@ -1,2 +1,2 @@
 # Vision
-Här beskrivs kundens idé till produkt/tjänst. En mer detaljerad version finns i ett visionsdokument, se länk... Visionsdokumentet följs upp med ett kravdokument, se länk...
+Här beskrivs kundens idé till produkt/tjänst. En mer detaljerad version finns i ett visionsdokument, [se länk](https://drive.google.com/file/d/1A7TDHj2jZDeeCd_PPh-5aNuXaQUVciVR/view?usp=sharing).
