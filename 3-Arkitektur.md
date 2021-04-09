@@ -1,4 +1,4 @@
 # Arkitektur
-Här beskrivs systemarkitekturen av produkten/tjänsten
+Här beskrivs systemarkitekturen av vår produkt
 
 (insert pic here)
